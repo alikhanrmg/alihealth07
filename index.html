@@ -9,6 +9,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script type="text/javascript">
+     (function(){
+        emailjs.init("W12Uvswk7HBPWseE");
+     })();
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -34,6 +42,7 @@
         <p class="intro">Personalized training, smart nutrition and sustainable habits — built around your real life.</p>
         <div class="actions">
           <a class="btn primary" href="#contact">Start Your Transformation →</a>
+          <button id="openAssessmentBtn" class="btn primary" style="background:#e32636; border-color:#e32636; cursor:pointer;">🔥 Free Fat Loss Assessment</button>
           <a class="btn ghost" href="#transformations">View Results</a>
         </div>
       </div>
@@ -52,17 +61,16 @@
       </div>
     </section>
 
-<section class="section">
-  <p class="eyebrow">LATEST</p>
-  <h2>Latest <span>Articles</span></h2>
-  <div class="cards">
-    <article class="card"><h3>Fat Loss Kaise Kare?</h3><p>Science-based fat loss guide.</p><a href="fat-loss-kaise-kare.html">Read Article →</a></article>
-    <article class="card"><h3>Weight Loss Diet Plan</h3><p>Healthy Indian diet.</p><a href="weight-loss-diet-plan.html">Read Article →</a></article>
-    <article class="card"><h3>Home Workout Guide</h3><p>Train without a gym.</p><a href="home-workout-guide.html">Read Article →</a></article>
-  </div>
-  <p><a class="btn" href="blog.html">View All Articles</a></p>
-</section>
-
+    <section class="section">
+      <p class="eyebrow">LATEST</p>
+      <h2>Latest <span>Articles</span></h2>
+      <div class="cards">
+        <article class="card"><h3>Fat Loss Kaise Kare?</h3><p>Science-based fat loss guide.</p><a href="fat-loss-kaise-kare.html">Read Article →</a></article>
+        <article class="card"><h3>Weight Loss Diet Plan</h3><p>Healthy Indian diet.</p><a href="weight-loss-diet-plan.html">Read Article →</a></article>
+        <article class="card"><h3>Home Workout Guide</h3><p>Train without a gym.</p><a href="home-workout-guide.html">Read Article →</a></article>
+      </div>
+      <p><a class="btn" href="blog.html">View All Articles</a></p>
+    </section>
 
     <section class="section" id="about">
       <p class="eyebrow">ABOUT ME</p>
@@ -96,23 +104,84 @@
       <p class="eyebrow">READY TO START?</p>
       <h2>YOUR TRANSFORMATION<br><span>STARTS TODAY.</span></h2>
       <a class="btn primary" href="https://wa.me/918298000321?text=Hi%20Ali%2C%20I%27m%20interested%20in%20online%20fitness%20coaching." target="_blank" rel="noopener">Chat on WhatsApp →</a>
-    <div class="social-links">
-  <p class="note">FOLLOW ME ON SOCIAL MEDIA</p>
+      <div class="social-links">
+        <p class="note">FOLLOW ME ON SOCIAL MEDIA</p>
 
-  <a class="btn" href="https://www.instagram.com/alihealth07/" target="_blank" rel="noopener">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:8px">
-      <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm5.5-3.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5z"/>
-    </svg>Instagram
-  </a>
+        <a class="btn" href="https://www.instagram.com/alihealth07/" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:8px">
+            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm5.5-3.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5z"/>
+          </svg>Instagram
+        </a>
 
-  <a class="btn" href="https://youtube.com/@alihealth07" target="_blank" rel="noopener">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:8px">
-      <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/>
-    </svg>YouTube
-  </a>
-</div>
+        <a class="btn" href="https://youtube.com/@alihealth07" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:8px">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/>
+          </svg>YouTube
+        </a>
+      </div>
     </section>
   </main>
+
+  <!-- Assessment Modal Form -->
+  <div id="assessmentModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModalBtn">&times;</span>
+      <h2 style="color:#fff; font-family:Anton,Impact,sans-serif; margin-bottom:5px;">FREE FAT LOSS <span>ASSESSMENT</span></h2>
+      <p style="color:#aaa; font-size:13px; margin-bottom:20px;">Apni details bharo, main aapke goals ke hisaab se customized plan ready karunga.</p>
+      
+      <form id="assessmentForm">
+        <input type="hidden" name="title" value="Fat Loss Assessment Lead">
+
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="cust_name" placeholder="Enter full name" required>
+        </div>
+
+        <div class="form-group">
+          <label>Gender</label>
+          <select id="cust_gender" required>
+            <option value="" disabled selected>Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Age</label>
+          <input type="number" id="cust_age" placeholder="e.g. 25" required>
+        </div>
+
+        <div class="form-group">
+          <label>Body Weight (kg)</label>
+          <input type="text" id="cust_weight" placeholder="e.g. 75 kg" required>
+        </div>
+
+        <div class="form-group">
+          <label>Height (in cm)</label>
+          <input type="number" id="cust_height" placeholder="e.g. 175" required>
+        </div>
+
+        <div class="form-group">
+          <label>Goal</label>
+          <input type="text" id="cust_goal" placeholder="e.g. Lose 10kg fat / Build muscle" required>
+        </div>
+
+        <div class="form-group">
+          <label>Profession</label>
+          <input type="text" id="cust_profession" placeholder="e.g. IT Job, Student, Business" required>
+        </div>
+
+        <input type="hidden" name="email" id="cust_email" value="lead@alihealth07.in">
+        <input type="hidden" name="name" id="final_name">
+        <input type="hidden" name="message" id="final_message">
+
+        <button type="submit" class="btn primary" id="submitBtn" style="width:100%; margin-top:15px; cursor:pointer;">Submit Assessment</button>
+      </form>
+      
+      <p id="formStatus" style="margin-top:15px; font-weight:bold; text-align:center; font-size:14px;"></p>
+    </div>
+  </div>
 
   <footer>© 2026 Ali Khan Fitness. All rights reserved.</footer>
 
