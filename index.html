@@ -42,7 +42,7 @@
         <p class="intro">Personalized training, smart nutrition and sustainable habits — built around your real life.</p>
         <div class="actions">
           <a class="btn primary" href="#contact">Start Your Transformation →</a>
-          <button id="openAssessmentBtn" class="btn primary" style="background:#e32636; border-color:#e32636; cursor:pointer;">🔥 Free Fat Loss Assessment</button>
+          <button id="openAssessmentBtn" class="btn primary assessment-btn">🔥 Free Fat Loss Assessment</button>
           <a class="btn ghost" href="#transformations">View Results</a>
         </div>
       </div>
@@ -126,19 +126,19 @@
   <div id="assessmentModal" class="modal">
     <div class="modal-content">
       <span class="close-btn" id="closeModalBtn">&times;</span>
-      <h2 style="color:#fff; font-family:Anton,Impact,sans-serif; margin-bottom:5px;">FREE FAT LOSS <span>ASSESSMENT</span></h2>
-      <p style="color:#aaa; font-size:13px; margin-bottom:20px;">Apni details bharo, main aapke goals ke hisaab se customized plan ready karunga.</p>
+      <h2 class="modal-title">FREE FAT LOSS <span>ASSESSMENT</span></h2>
+      <p class="modal-sub">Apni details bharo, main aapke goals ke hisaab se customized plan ready karunga.</p>
       
       <form id="assessmentForm">
         <input type="hidden" name="title" value="Fat Loss Assessment Lead">
 
         <div class="form-group">
-          <label>Full Name</label>
+          <label for="cust_name">Full Name</label>
           <input type="text" id="cust_name" placeholder="Enter full name" required>
         </div>
 
         <div class="form-group">
-          <label>Gender</label>
+          <label for="cust_gender">Gender</label>
           <select id="cust_gender" required>
             <option value="" disabled selected>Select Gender</option>
             <option value="Male">Male</option>
@@ -148,27 +148,27 @@
         </div>
 
         <div class="form-group">
-          <label>Age</label>
+          <label for="cust_age">Age</label>
           <input type="number" id="cust_age" placeholder="e.g. 25" required>
         </div>
 
         <div class="form-group">
-          <label>Body Weight (kg)</label>
+          <label for="cust_weight">Body Weight (kg)</label>
           <input type="text" id="cust_weight" placeholder="e.g. 75 kg" required>
         </div>
 
         <div class="form-group">
-          <label>Height (in cm)</label>
+          <label for="cust_height">Height (in cm)</label>
           <input type="number" id="cust_height" placeholder="e.g. 175" required>
         </div>
 
         <div class="form-group">
-          <label>Goal</label>
+          <label for="cust_goal">Goal</label>
           <input type="text" id="cust_goal" placeholder="e.g. Lose 10kg fat / Build muscle" required>
         </div>
 
         <div class="form-group">
-          <label>Profession</label>
+          <label for="cust_profession">Profession</label>
           <input type="text" id="cust_profession" placeholder="e.g. IT Job, Student, Business" required>
         </div>
 
@@ -176,10 +176,10 @@
         <input type="hidden" name="name" id="final_name">
         <input type="hidden" name="message" id="final_message">
 
-        <button type="submit" class="btn primary" id="submitBtn" style="width:100%; margin-top:15px; cursor:pointer;">Submit Assessment</button>
+        <button type="submit" class="btn primary submit-btn" id="submitBtn">Submit Assessment</button>
       </form>
       
-      <p id="formStatus" style="margin-top:15px; font-weight:bold; text-align:center; font-size:14px;"></p>
+      <div id="formStatus" class="form-status"></div>
     </div>
   </div>
 
