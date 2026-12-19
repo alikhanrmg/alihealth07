@@ -1,3 +1,4 @@
+emailjs.init("xh4_ngLr_fd7N88Ac");
 document.addEventListener('DOMContentLoaded', function() {
     // Navigation Mobile Menu Toggle
     const btn = document.getElementById('menuBtn');
