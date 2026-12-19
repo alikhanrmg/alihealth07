@@ -67,7 +67,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 `Goal: ${goalVal}\n` +
                 `Profession: ${professionVal}`;
 
-            emailjs.sendForm('service_e2tleyo', 'template_ee3vtlc', this)
+            emailjs.sendForm('service_777pye8', 'template_ee3vtic', this)
+                
                 .then(function(response) {
                     console.log("EmailJS Success:", response);
                     statusText.style.color = "#2ed573";
