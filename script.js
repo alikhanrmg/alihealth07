@@ -67,8 +67,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 `Height: ${heightVal} cm\n` +
                 `Goal: ${goalVal}\n` +
                 `Profession: ${professionVal}`;
-
-            emailjs.sendForm('service_777pye8', 'template_ee3vtic', this)
+emailjs.sendForm('service_777pye8', 'template_ufvsdda', form)
+    
                 
                 .then(function(response) {
                     console.log("EmailJS Success:", response);
